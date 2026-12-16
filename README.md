@@ -1,5 +1,7 @@
 # E-Commerce Product Store
 
+Live Demo: [https://charlasaiprasad.github.io/ecommerce-product-store/](https://charlasaiprasad.github.io/ecommerce-product-store/)
+
 A simple, responsive front-end e-commerce store built with HTML, CSS, and JavaScript.
 
 ## Features
